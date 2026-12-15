@@ -3,215 +3,193 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Yashit Kumar — ML Systems, Quant &amp; Low-Latency C++ Portfolio</title>
-  <meta name="description" content="Yashit Kumar (IIT Bombay, 2023–2027) — Portfolio of 15 open-source ML, GenAI, Quant, Data Engineering, and C++17 Systems projects with live interactive demos." />
+  <title>Yashit Kumar — ML Systems, Quant &amp; C++17 Portfolio</title>
+  <meta name="description" content="Yashit Kumar (IIT Bombay, 2023–2027) — ML Systems, Low-Latency C++17, Quantitative Validation, and Data Engineering portfolio with 15 live interactive browser demos." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <div class="bg-grid" aria-hidden="true"></div>
-  <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
-  <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
+  <canvas id="bg-curves" class="bg-curves" aria-hidden="true"></canvas>
 
+  <!-- NAVBAR -->
   <header class="nav-wrap">
     <nav class="nav container">
       <a href="#top" class="brand">
-        <span class="brand-mark">YK</span>
-        <span class="brand-text">Yashit Kumar</span>
+        <span class="brand-badge">YK</span>
+        <span class="brand-name">Yashit Kumar</span>
       </a>
-      <div class="nav-links">
+      <div class="nav-right">
         <a href="#about">About</a>
-        <a href="#projects">Projects</a>
-        <a href="#skills">Stack</a>
         <a href="#education">Education</a>
-        <a href="#contact" class="nav-cta">Contact</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact" class="nav-contact-btn">Contact</a>
       </div>
     </nav>
   </header>
 
-  <main id="top" class="container">
-    <!-- HERO -->
-    <section class="hero">
-      <div class="hero-left">
-        <div class="status-pill">
-          <span class="pulse-dot"></span>
-          <span>IIT Bombay (2023–2027) &middot; Open to ML, Quant &amp; Systems Roles</span>
+  <main id="top">
+    <!-- CENTERED EDITORIAL HERO -->
+    <section class="hero container">
+      <div class="avail-pill">
+        <span class="dot-green"></span>
+        <span>Open to ML, Quant &amp; Systems Roles</span>
+      </div>
+
+      <h1 class="hero-title">
+        Hi, I&rsquo;m <span class="name-silver">Yashit Kumar</span>
+      </h1>
+
+      <div class="hero-type-row">
+        <span id="hero-typed"></span><span class="caret">|</span>
+      </div>
+
+      <p class="hero-lead">
+        I build from-scratch PyTorch fine-tuning, stage-attributed RAG evaluation, low-latency C++17 storage &amp; matching engines, and statistically validated ML pipelines &mdash; every one shipping with a live browser demo.
+      </p>
+
+      <div class="hero-cta">
+        <a href="#projects" class="btn-white">
+          <span>Explore Projects</span>
+          <span aria-hidden="true">&rarr;</span>
+        </a>
+        <a href="https://github.com/Yashit2005" target="_blank" rel="noopener" class="btn-glass">
+          <span>GitHub Profile</span>
+        </a>
+        <a href="#contact" class="btn-glass">
+          <span>Get in Touch</span>
+        </a>
+      </div>
+
+      <div class="hero-metrics">
+        <div class="hm-item">
+          <div class="hm-num">15 / 15</div>
+          <div class="hm-lbl">Live Browser Demos</div>
         </div>
-        <h1>
-          Building <span class="grad-text">ML Systems &amp; Low-Latency Engines</span> from First Principles.
-        </h1>
-        <p class="hero-sub">
-          B.Tech at <strong>IIT Bombay</strong> crafting zero-wrapper PyTorch PEFT, stage-attributed RAG evaluators,
-          <strong>C++17</strong> LSM-tree storage &amp; limit order books, causal uplift models, and production SQL/MLOps pipelines
-          &mdash; all shipping with <strong>15 zero-backend live demos</strong>.
+        <div class="hm-sep"></div>
+        <div class="hm-item">
+          <div class="hm-num">153.5k/s</div>
+          <div class="hm-lbl">C++17 LSM Writes</div>
+        </div>
+        <div class="hm-sep"></div>
+        <div class="hm-item">
+          <div class="hm-num">5.05M/s</div>
+          <div class="hm-lbl">C++17 Order Book</div>
+        </div>
+        <div class="hm-sep"></div>
+        <div class="hm-item">
+          <div class="hm-num">188k+</div>
+          <div class="hm-lbl">Verified Assertions</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section container reveal">
+      <div class="sec-head-center">
+        <span class="eyebrow">&mdash; ABOUT ME</span>
+        <h2>First-principles engineering,<br>verified by measurement.</h2>
+        <p class="sec-sub">
+          Undergraduate at <strong>IIT Bombay</strong> working across the boundary between machine learning theory and systems implementation. Instead of wrapping black-box libraries, I build core primitives from scratch &mdash; LoRA adapters without <code>peft</code>, LSM-trees from the byte layout up, and statistical validation harnesses that catch overfitting before deployment.
         </p>
-        <div class="hero-actions">
-          <a href="#projects" class="btn btn-primary">Explore 15 Live Systems &rarr;</a>
-          <a href="https://github.com/Yashit2005" target="_blank" rel="noopener" class="btn btn-ghost">GitHub Profile</a>
-          <a href="https://www.linkedin.com/in/yashit-kumar-47b068285" target="_blank" rel="noopener" class="btn btn-ghost">LinkedIn</a>
-        </div>
-        <div class="hero-stats">
-          <div class="stat-box">
-            <div class="stat-val">15 / 15</div>
-            <div class="stat-lbl">Live Browser Demos</div>
-          </div>
-          <div class="stat-box">
-            <div class="stat-val">153.5k/s</div>
-            <div class="stat-lbl">C++17 LSM Writes</div>
-          </div>
-          <div class="stat-box">
-            <div class="stat-val">5.05M/s</div>
-            <div class="stat-lbl">C++17 Order Book</div>
-          </div>
-          <div class="stat-box">
-            <div class="stat-val">~31K</div>
-            <div class="stat-lbl">Core Source LOC</div>
-          </div>
-        </div>
       </div>
 
-      <div class="hero-terminal" aria-label="Developer summary card">
-        <div class="term-bar">
-          <span class="dot red"></span><span class="dot amber"></span><span class="dot green"></span>
-          <span class="term-title">yashit@iitb:~/portfolio &mdash; python3 profile.py</span>
+      <div class="about-grid">
+        <div class="about-card">
+          <div class="ac-kicker">01 &middot; ML &amp; GENAI</div>
+          <h3>Adaptation, Evaluation &amp; Routing</h3>
+          <p>From-scratch PyTorch LoRA with fused-QKV slicing, NumPy-only stage-attributed RAG evaluation across 640 configs, and Bayesian Thompson Sampling LLM routing.</p>
         </div>
-        <pre class="term-code"><code><span class="kw">class</span> <span class="cls">YashitKumar</span>:
-    institute  = <span class="str">"IIT Bombay (B.Tech, 2023–2027)"</span>
-    location   = <span class="str">"Mumbai / Gurgaon, India"</span>
-    pillars    = [
-        <span class="str">"LLM Fine-Tuning &amp; RAG Evaluation"</span>,
-        <span class="str">"C++17 Storage &amp; Matching Engines"</span>,
-        <span class="str">"Quant Backtesting &amp; Causal Uplift"</span>,
-        <span class="str">"Production MLOps &amp; SQL Warehouses"</span>,
-    ]
-
-    <span class="kw">def</span> <span class="fn">verified_highlights</span>(<span class="arg">self</span>):
-        <span class="kw">return</span> {
-            <span class="str">"lora_r32"</span>: <span class="str">"50.2% EM (beats full FT 48.7%)"</span>,
-            <span class="str">"rag_eval"</span>: <span class="str">"70.4% -> 90.4% ceiling, 85 tests"</span>,
-            <span class="str">"lsm_tree"</span>: <span class="str">"42.1x Bloom speedup, 188k checks"</span>,
-            <span class="str">"backtest"</span>: <span class="str">"DSR(188)=0.359 catches noise"</span>,
-        }</code></pre>
-        <div class="term-live">
-          <span class="term-prompt">&gt;</span>
-          <span id="typed-line" class="typed-text"></span><span class="cursor">|</span>
+        <div class="about-card">
+          <div class="ac-kicker">02 &middot; LOW-LATENCY C++17</div>
+          <h3>Storage &amp; Matching Engines</h3>
+          <p>Zero-dependency LSM-tree (arena skiplist, CRC WAL, prefix SSTables, Bloom filters, atomic MANIFEST) and a 5.05M ops/s price-time-priority Limit Order Book.</p>
         </div>
-      </div>
-    </section>
-
-    <!-- ABOUT / PILLARS -->
-    <section id="about" class="section">
-      <div class="section-head">
-        <span class="kicker">Engineering Philosophy</span>
-        <h2>Measure Everything. Skip Wrapper Magic.</h2>
-      </div>
-      <div class="pillars-grid">
-        <article class="pillar-card">
-          <div class="pillar-icon">&#x1F9EC;</div>
-          <h3>First-Principles ML &amp; GenAI</h3>
-          <p>Implemented LoRA without <code>peft</code> (handling GPT-2 <code>Conv1D</code> transposes &amp; fused-QKV slicing), NumPy-only RAG stage attribution, and Bayesian Thompson Sampling LLM routing.</p>
-        </article>
-        <article class="pillar-card">
-          <div class="pillar-icon">&#x26A1;</div>
-          <h3>Zero-Dep C++17 Systems</h3>
-          <p>Built an LSM-Tree KV store from the byte layout up (arena skiplist, CRC WAL, SSTables, Bloom filters, atomic manifest) and a 5M+ ops/s price-time-priority Limit Order Book.</p>
-        </article>
-        <article class="pillar-card">
-          <div class="pillar-icon">&#x1F4CA;</div>
-          <h3>Statistical &amp; Causal Rigor</h3>
-          <p>Applied Deflated Sharpe Ratio, circular block bootstrap, paired permutation testing, S/T/X-Learner uplift Qini curves, and pure-SQL SRM-gated A/B readouts.</p>
-        </article>
-      </div>
-    </section>
-
-    <!-- PROJECTS -->
-    <section id="projects" class="section">
-      <div class="section-head row-between">
-        <div>
-          <span class="kicker">Priority-Ordered Portfolio (P01 &rarr; P15)</span>
-          <h2>15 Engineered Systems &amp; Live Demos</h2>
-        </div>
-        <div class="filter-bar" role="tablist" aria-label="Filter projects by domain">
-          <button class="filter-btn active" data-filter="all">All (15)</button>
-          <button class="filter-btn" data-filter="ml">ML &amp; GenAI (6)</button>
-          <button class="filter-btn" data-filter="systems">C++17 &amp; Systems (3)</button>
-          <button class="filter-btn" data-filter="quant">Quant &amp; Causal (2)</button>
-          <button class="filter-btn" data-filter="data">MLOps &amp; Data (4)</button>
-        </div>
-      </div>
-
-      <div id="projects-grid" class="projects-grid"></div>
-    </section>
-
-    <!-- SKILLS -->
-    <section id="skills" class="section">
-      <div class="section-head">
-        <span class="kicker">Technical Stack</span>
-        <h2>Languages, Frameworks &amp; Systems Tooling</h2>
-      </div>
-      <div class="skills-grid">
-        <div class="skill-group">
-          <h3>Languages &amp; Core Systems</h3>
-          <div class="tag-cloud">
-            <span>Python 3</span><span>C++17</span><span>SQL (SQLite / Postgres)</span><span>TypeScript / JavaScript</span><span>HTML5 / CSS3</span><span>POSIX Sockets / Winsock2</span>
-          </div>
-        </div>
-        <div class="skill-group">
-          <h3>ML, Deep Learning &amp; GenAI</h3>
-          <div class="tag-cloud">
-            <span>PyTorch</span><span>HuggingFace Transformers</span><span>LoRA / PEFT</span><span>LangGraph</span><span>OpenCLIP</span><span>FAISS</span><span>XGBoost</span><span>LightGBM</span><span>Scikit-Learn</span>
-          </div>
-        </div>
-        <div class="skill-group">
-          <h3>Statistics, Causal &amp; Quant</h3>
-          <div class="tag-cloud">
-            <span>Bootstrap &amp; Permutation Tests</span><span>Deflated Sharpe Ratio</span><span>Walk-Forward Validation</span><span>S/T/X-Learner Uplift</span><span>Thompson Sampling</span><span>A/B Testing &amp; SRM</span>
-          </div>
-        </div>
-        <div class="skill-group">
-          <h3>MLOps, Serving &amp; Frontend</h3>
-          <div class="tag-cloud">
-            <span>FastAPI &amp; WebSockets</span><span>MLflow</span><span>Optuna</span><span>SHAP</span><span>Evidently AI</span><span>Docker</span><span>React 19</span><span>Transformers.js (WASM)</span><span>Pytest</span>
-          </div>
+        <div class="about-card">
+          <div class="ac-kicker">03 &middot; QUANT, CAUSAL &amp; DATA</div>
+          <h3>Evidence Over Vanity Metrics</h3>
+          <p>Deflated Sharpe Ratio &amp; circular block bootstrap backtesting, S/T/X-Learner causal uplift, imbalanced fraud MLOps, and a 21-model SQL warehouse with 31 assertions.</p>
         </div>
       </div>
     </section>
 
     <!-- EDUCATION -->
-    <section id="education" class="section">
-      <div class="section-head">
-        <span class="kicker">Background</span>
+    <section id="education" class="section container reveal">
+      <div class="sec-head-center">
+        <span class="eyebrow">&mdash; ACADEMIC BACKGROUND</span>
         <h2>Education</h2>
       </div>
-      <div class="edu-card">
-        <div class="edu-main">
-          <div>
-            <h3>Indian Institute of Technology (IIT) Bombay</h3>
-            <p class="edu-deg">B.Tech in Mechanical Engineering &middot; Minor/Focus in Machine Learning, Data Science &amp; Systems</p>
-          </div>
-          <span class="edu-year">2023 &ndash; 2027</span>
+      <div class="edu-panel">
+        <div class="edu-left">
+          <div class="edu-inst">Indian Institute of Technology Bombay</div>
+          <div class="edu-degree">B.Tech, Mechanical Engineering &middot; Focus in Machine Learning, Quant &amp; Systems</div>
+          <p class="edu-desc">
+            Coursework &amp; independent engineering spanning Statistical Learning, Data Structures &amp; Algorithms, Deep Learning, Econometrics/Causal Inference, and Systems Programming in C++17 &amp; Python.
+          </p>
         </div>
-        <p class="edu-note">
-          Focused on building reproducible, measurable software across deep learning adaptation, retrieval evaluation,
-          storage engines, quantitative validation, and end-to-end MLOps.
-        </p>
+        <div class="edu-meta">
+          <span class="edu-pill">2023 &ndash; 2027</span>
+          <span class="edu-loc">Mumbai, India</span>
+        </div>
       </div>
     </section>
 
-    <!-- CONTACT -->
-    <section id="contact" class="section contact-section">
-      <div class="contact-card">
-        <div>
-          <span class="kicker">Get In Touch</span>
-          <h2>Open to ML Engineering, Quant &amp; Systems Roles</h2>
-          <p>Happy to discuss any of the 15 projects, live demos, or internship / full-time placement opportunities.</p>
+    <!-- INTERACTIVE SKILLS ("TAP A SKILL") -->
+    <section id="skills" class="section container reveal">
+      <div class="sec-head-center">
+        <span class="eyebrow">&mdash; WHAT I USE</span>
+        <h2>Skills &amp; Technologies</h2>
+        <p class="sec-sub">A toolkit forged across 15 zero-wrapper systems. Tap any skill to see exact projects &amp; verified results.</p>
+      </div>
+
+      <div id="skill-pills" class="skill-pills" role="list"></div>
+
+      <div id="skill-drawer" class="skill-drawer hidden" aria-live="polite">
+        <div class="sd-head">
+          <div>
+            <span class="sd-kicker">APPLIED IN PRODUCTION-STYLE SYSTEMS</span>
+            <h3 id="sd-title"></h3>
+          </div>
+          <button id="sd-close" class="sd-close" aria-label="Close skill details">&times;</button>
         </div>
-        <div class="contact-links">
-          <a href="mailto:yashitkumar180@gmail.com" class="btn btn-primary">yashitkumar180@gmail.com</a>
-          <a href="https://www.linkedin.com/in/yashit-kumar-47b068285" target="_blank" rel="noopener" class="btn btn-ghost">LinkedIn</a>
-          <a href="https://github.com/Yashit2005" target="_blank" rel="noopener" class="btn btn-ghost">GitHub</a>
+        <p id="sd-summary" class="sd-summary"></p>
+        <div id="sd-projects" class="sd-projects"></div>
+      </div>
+    </section>
+
+    <!-- FEATURED PROJECTS WITH REAL LIVE-DEMO SCREENSHOTS -->
+    <section id="projects" class="section container reveal">
+      <div class="sec-head-center">
+        <span class="eyebrow">&mdash; MY WORK</span>
+        <h2>Featured Projects</h2>
+        <p class="sec-sub">Each one ships a live interactive demo you can try directly in the browser. Click any card preview to inspect.</p>
+      </div>
+
+      <div class="filter-row" role="tablist" aria-label="Filter projects">
+        <button class="f-tab active" data-filter="featured">Featured (6)</button>
+        <button class="f-tab" data-filter="all">All Systems (15)</button>
+        <button class="f-tab" data-filter="ml">ML &amp; GenAI (6)</button>
+        <button class="f-tab" data-filter="systems">C++17 Systems (3)</button>
+        <button class="f-tab" data-filter="quant">Quant &amp; Causal (2)</button>
+        <button class="f-tab" data-filter="data">MLOps &amp; Data (4)</button>
+      </div>
+
+      <div id="projects-grid" class="projects-grid"></div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section container reveal">
+      <div class="contact-panel">
+        <span class="eyebrow">&mdash; GET IN TOUCH</span>
+        <h2>Let&rsquo;s build something rigorous.</h2>
+        <p class="sec-sub">Open to AI/ML Engineering, Quantitative Research, Data Science, and Systems SDE internships &amp; placement roles.</p>
+        <div class="contact-actions">
+          <a href="mailto:yashitkumar180@gmail.com" class="btn-white">yashitkumar180@gmail.com</a>
+          <a href="https://www.linkedin.com/in/yashit-kumar-47b068285" target="_blank" rel="noopener" class="btn-glass">LinkedIn &rarr;</a>
+          <a href="https://github.com/Yashit2005" target="_blank" rel="noopener" class="btn-glass">GitHub &rarr;</a>
         </div>
       </div>
     </section>
@@ -219,8 +197,30 @@
 
   <footer class="footer container">
     <span>&copy; 2026 Yashit Kumar &middot; IIT Bombay</span>
-    <span>Built with zero frameworks &middot; All 15 live demos hosted on GitHub Pages</span>
+    <span>github.com/Yashit2005 &middot; 15 Live Browser Demos</span>
   </footer>
+
+  <!-- PROJECT PREVIEW LIGHTBOX MODAL -->
+  <div id="modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <div class="modal-sheet">
+      <button class="modal-close" id="modal-close" aria-label="Close preview">&times;</button>
+      <div class="modal-img-wrap">
+        <img id="modal-img" src="" alt="" />
+      </div>
+      <div class="modal-body">
+        <div id="modal-kicker" class="card-kicker"></div>
+        <h3 id="modal-title"></h3>
+        <p id="modal-desc"></p>
+        <div id="modal-metrics" class="modal-metrics"></div>
+        <div id="modal-tags" class="card-tags"></div>
+        <div class="modal-links">
+          <a id="modal-demo" href="#" target="_blank" rel="noopener" class="btn-white">Open Live Demo &rarr;</a>
+          <a id="modal-repo" href="#" target="_blank" rel="noopener" class="btn-glass">View Source on GitHub &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </div>
 
   <script src="app.js"></script>
 </body>
