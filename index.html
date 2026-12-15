@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yashit Kumar — ML Systems, Quant &amp; Low-Latency C++ Portfolio</title>
+  <meta name="description" content="Yashit Kumar (IIT Bombay, 2023–2027) — Portfolio of 15 open-source ML, GenAI, Quant, Data Engineering, and C++17 Systems projects with live interactive demos." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
+
+  <header class="nav-wrap">
+    <nav class="nav container">
+      <a href="#top" class="brand">
+        <span class="brand-mark">YK</span>
+        <span class="brand-text">Yashit Kumar</span>
+      </a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Stack</a>
+        <a href="#education">Education</a>
+        <a href="#contact" class="nav-cta">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top" class="container">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-left">
+        <div class="status-pill">
+          <span class="pulse-dot"></span>
+          <span>IIT Bombay (2023–2027) &middot; Open to ML, Quant &amp; Systems Roles</span>
+        </div>
+        <h1>
+          Building <span class="grad-text">ML Systems &amp; Low-Latency Engines</span> from First Principles.
+        </h1>
+        <p class="hero-sub">
+          B.Tech at <strong>IIT Bombay</strong> crafting zero-wrapper PyTorch PEFT, stage-attributed RAG evaluators,
+          <strong>C++17</strong> LSM-tree storage &amp; limit order books, causal uplift models, and production SQL/MLOps pipelines
+          &mdash; all shipping with <strong>15 zero-backend live demos</strong>.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">Explore 15 Live Systems &rarr;</a>
+          <a href="https://github.com/Yashit2005" target="_blank" rel="noopener" class="btn btn-ghost">GitHub Profile</a>
+          <a href="https://www.linkedin.com/in/yashit-kumar-47b068285" target="_blank" rel="noopener" class="btn btn-ghost">LinkedIn</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-box">
+            <div class="stat-val">15 / 15</div>
+            <div class="stat-lbl">Live Browser Demos</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-val">153.5k/s</div>
+            <div class="stat-lbl">C++17 LSM Writes</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-val">5.05M/s</div>
+            <div class="stat-lbl">C++17 Order Book</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-val">~31K</div>
+            <div class="stat-lbl">Core Source LOC</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-terminal" aria-label="Developer summary card">
+        <div class="term-bar">
+          <span class="dot red"></span><span class="dot amber"></span><span class="dot green"></span>
+          <span class="term-title">yashit@iitb:~/portfolio &mdash; python3 profile.py</span>
+        </div>
+        <pre class="term-code"><code><span class="kw">class</span> <span class="cls">YashitKumar</span>:
+    institute  = <span class="str">"IIT Bombay (B.Tech, 2023–2027)"</span>
+    location   = <span class="str">"Mumbai / Gurgaon, India"</span>
+    pillars    = [
+        <span class="str">"LLM Fine-Tuning &amp; RAG Evaluation"</span>,
+        <span class="str">"C++17 Storage &amp; Matching Engines"</span>,
+        <span class="str">"Quant Backtesting &amp; Causal Uplift"</span>,
+        <span class="str">"Production MLOps &amp; SQL Warehouses"</span>,
+    ]
+
+    <span class="kw">def</span> <span class="fn">verified_highlights</span>(<span class="arg">self</span>):
+        <span class="kw">return</span> {
+            <span class="str">"lora_r32"</span>: <span class="str">"50.2% EM (beats full FT 48.7%)"</span>,
+            <span class="str">"rag_eval"</span>: <span class="str">"70.4% -> 90.4% ceiling, 85 tests"</span>,
+            <span class="str">"lsm_tree"</span>: <span class="str">"42.1x Bloom speedup, 188k checks"</span>,
+            <span class="str">"backtest"</span>: <span class="str">"DSR(188)=0.359 catches noise"</span>,
+        }</code></pre>
+        <div class="term-live">
+          <span class="term-prompt">&gt;</span>
+          <span id="typed-line" class="typed-text"></span><span class="cursor">|</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT / PILLARS -->
+    <section id="about" class="section">
+      <div class="section-head">
+        <span class="kicker">Engineering Philosophy</span>
+        <h2>Measure Everything. Skip Wrapper Magic.</h2>
+      </div>
+      <div class="pillars-grid">
+        <article class="pillar-card">
+          <div class="pillar-icon">&#x1F9EC;</div>
+          <h3>First-Principles ML &amp; GenAI</h3>
+          <p>Implemented LoRA without <code>peft</code> (handling GPT-2 <code>Conv1D</code> transposes &amp; fused-QKV slicing), NumPy-only RAG stage attribution, and Bayesian Thompson Sampling LLM routing.</p>
+        </article>
+        <article class="pillar-card">
+          <div class="pillar-icon">&#x26A1;</div>
+          <h3>Zero-Dep C++17 Systems</h3>
+          <p>Built an LSM-Tree KV store from the byte layout up (arena skiplist, CRC WAL, SSTables, Bloom filters, atomic manifest) and a 5M+ ops/s price-time-priority Limit Order Book.</p>
+        </article>
+        <article class="pillar-card">
+          <div class="pillar-icon">&#x1F4CA;</div>
+          <h3>Statistical &amp; Causal Rigor</h3>
+          <p>Applied Deflated Sharpe Ratio, circular block bootstrap, paired permutation testing, S/T/X-Learner uplift Qini curves, and pure-SQL SRM-gated A/B readouts.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <div class="section-head row-between">
+        <div>
+          <span class="kicker">Priority-Ordered Portfolio (P01 &rarr; P15)</span>
+          <h2>15 Engineered Systems &amp; Live Demos</h2>
+        </div>
+        <div class="filter-bar" role="tablist" aria-label="Filter projects by domain">
+          <button class="filter-btn active" data-filter="all">All (15)</button>
+          <button class="filter-btn" data-filter="ml">ML &amp; GenAI (6)</button>
+          <button class="filter-btn" data-filter="systems">C++17 &amp; Systems (3)</button>
+          <button class="filter-btn" data-filter="quant">Quant &amp; Causal (2)</button>
+          <button class="filter-btn" data-filter="data">MLOps &amp; Data (4)</button>
+        </div>
+      </div>
+
+      <div id="projects-grid" class="projects-grid"></div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+      <div class="section-head">
+        <span class="kicker">Technical Stack</span>
+        <h2>Languages, Frameworks &amp; Systems Tooling</h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-group">
+          <h3>Languages &amp; Core Systems</h3>
+          <div class="tag-cloud">
+            <span>Python 3</span><span>C++17</span><span>SQL (SQLite / Postgres)</span><span>TypeScript / JavaScript</span><span>HTML5 / CSS3</span><span>POSIX Sockets / Winsock2</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3>ML, Deep Learning &amp; GenAI</h3>
+          <div class="tag-cloud">
+            <span>PyTorch</span><span>HuggingFace Transformers</span><span>LoRA / PEFT</span><span>LangGraph</span><span>OpenCLIP</span><span>FAISS</span><span>XGBoost</span><span>LightGBM</span><span>Scikit-Learn</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3>Statistics, Causal &amp; Quant</h3>
+          <div class="tag-cloud">
+            <span>Bootstrap &amp; Permutation Tests</span><span>Deflated Sharpe Ratio</span><span>Walk-Forward Validation</span><span>S/T/X-Learner Uplift</span><span>Thompson Sampling</span><span>A/B Testing &amp; SRM</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3>MLOps, Serving &amp; Frontend</h3>
+          <div class="tag-cloud">
+            <span>FastAPI &amp; WebSockets</span><span>MLflow</span><span>Optuna</span><span>SHAP</span><span>Evidently AI</span><span>Docker</span><span>React 19</span><span>Transformers.js (WASM)</span><span>Pytest</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="section">
+      <div class="section-head">
+        <span class="kicker">Background</span>
+        <h2>Education</h2>
+      </div>
+      <div class="edu-card">
+        <div class="edu-main">
+          <div>
+            <h3>Indian Institute of Technology (IIT) Bombay</h3>
+            <p class="edu-deg">B.Tech in Mechanical Engineering &middot; Minor/Focus in Machine Learning, Data Science &amp; Systems</p>
+          </div>
+          <span class="edu-year">2023 &ndash; 2027</span>
+        </div>
+        <p class="edu-note">
+          Focused on building reproducible, measurable software across deep learning adaptation, retrieval evaluation,
+          storage engines, quantitative validation, and end-to-end MLOps.
+        </p>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact-section">
+      <div class="contact-card">
+        <div>
+          <span class="kicker">Get In Touch</span>
+          <h2>Open to ML Engineering, Quant &amp; Systems Roles</h2>
+          <p>Happy to discuss any of the 15 projects, live demos, or internship / full-time placement opportunities.</p>
+        </div>
+        <div class="contact-links">
+          <a href="mailto:yashitkumar180@gmail.com" class="btn btn-primary">yashitkumar180@gmail.com</a>
+          <a href="https://www.linkedin.com/in/yashit-kumar-47b068285" target="_blank" rel="noopener" class="btn btn-ghost">LinkedIn</a>
+          <a href="https://github.com/Yashit2005" target="_blank" rel="noopener" class="btn btn-ghost">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <span>&copy; 2026 Yashit Kumar &middot; IIT Bombay</span>
+    <span>Built with zero frameworks &middot; All 15 live demos hosted on GitHub Pages</span>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
