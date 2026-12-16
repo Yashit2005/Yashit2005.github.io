@@ -248,7 +248,10 @@ const PILLARS = [
   const bar = document.getElementById("scroll-progress");
   const navLinks = Array.from(document.querySelectorAll(".nav-link"));
   const sections = navLinks
-    .map((a) => document.querySelector(a.getAttribute("href")))
+    .map((a) => {
+      const href = a.getAttribute("href");
+      return href && href.startsWith("#") ? document.querySelector(href) : null;
+    })
     .filter(Boolean);
 
   function update() {
